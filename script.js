@@ -5,7 +5,7 @@ const logo = document.getElementsByClassName("logo")[0];
 const paragraphs = document.getElementsByTagName("p");
 const navLinks = document.querySelectorAll("nav a");
 
-// Change some styles (example)
+
 logo.style.color = "#5a4fcf";
 
 for (let i = 0; i < paragraphs.length; i++) {
